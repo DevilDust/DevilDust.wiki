@@ -3,9 +3,8 @@
 
 ###Initial News Release  
 
-
-DevilDust is a Mod for Arma 3.  It currently has been in development since April of this year, with some time off   
-in between.  Many basics features of the mod are in semi-working condition.  Several 3D models have been added to   
+####Author: pAxton
+DevilDust is a Mod for Arma 3.  It currently has been in development since April of this year, with some time off in between.  Many basics features of the mod are in semi-working condition.  Several 3D models have been added to   
 the game as long with textures.  Some characters also have been re-textured. 
 
 ![](https://github.com/DevilDust/DevilDust/blob/master/%40DevilDust/Source_Code/DevilImage.jpg)
