@@ -1,1 +1,1 @@
-[DownLoad](http://devildust.github.io/DevilDust/)
+[Download: DevilDust v0.0.1-alpha](http://devildust.github.io/DevilDust/)
