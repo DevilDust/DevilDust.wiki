@@ -1,1 +1,1 @@
-[WebSite](http://devildust.github.io/DevilDust/)
+[DownLoad](http://devildust.github.io/DevilDust/)
