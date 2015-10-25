@@ -1,5 +1,5 @@
 #DevilDust wiki!  
-##Change Log  
+##Changelog  
 
 ###10-16-15
 
